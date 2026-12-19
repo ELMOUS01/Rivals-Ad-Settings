@@ -1,0 +1,19 @@
+{
+    "adsEnabled": true,
+
+    "interstitialEnabled": true,
+    "interstitialFirstLevel": 3,
+    "interstitialEveryRuns": 1,
+    "interstitialCooldownSeconds": 60,
+    "interstitialAfterRewardedSeconds": 60,
+    "interstitialOnWin": true,
+    "interstitialOnLose": true,
+    "interstitialMaxPerSession": 0,
+
+    "rewardedEnabled": true,
+
+    "bannerEnabled": false,
+    "bannerOnHome": true,
+    "bannerInGameplay": false,
+    "bannerAtTop": false
+}
