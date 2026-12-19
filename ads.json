@@ -13,7 +13,7 @@
     "rewardedEnabled": true,
 
     "bannerEnabled": false,
-    "bannerOnHome": true,
+    "bannerOnHome": false,
     "bannerInGameplay": false,
     "bannerAtTop": false
 }
